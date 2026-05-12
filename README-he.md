@@ -105,4 +105,4 @@ npm run dev
 © **כל הזכויות שמורות (All Rights Reserved)**
 
 👨‍💻 **פותח ותוכנן על ידי:** 
-**Rache Shulzinger** - Full Stack & AI Developer | Building intelligent, real-time, scalable solutions.
+**Rachel Shulzinger** - Full Stack & AI Developer | Building intelligent, real-time, scalable solutions.
