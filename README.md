@@ -108,4 +108,4 @@ npm run dev
 © **All Rights Reserved**
 
 👨‍💻 **Developed and Architected by:** 
-**Yehudit Kraus** - Full Stack & AI Developer | Building intelligent, real-time, scalable solutions.
+**Rachel Shulzinger** - Full Stack & AI Developer | Building intelligent, real-time, scalable solutions.
